@@ -1,4 +1,6 @@
-Welcome to the docker-jupyter wiki!
+:toc:
+:toc-placement!:
+toc::[]
 
 == Password
 https://jupyter-notebook.readthedocs.io/en/stable/public_server.html
